@@ -8,6 +8,7 @@ should be checked against the linked primary sources.
 
 | Date (KST) | English | Korean |
 | --- | --- | --- |
+| 2027-01-02 | [English](2027-01-02.md) | [한국어](../2027-01-02.md) |
 | 2027-01-01 | [English](2027-01-01.md) | [한국어](../2027-01-01.md) |
 | 2026-12-31 | [English](2026-12-31.md) | [한국어](../2026-12-31.md) |
 | 2026-12-30 | [English](2026-12-30.md) | [한국어](../2026-12-30.md) |
